@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__xcodebuildmcp*",
+      "mcp__xcodebuildmcp__list_sims",
+      "mcp__xcodebuildmcp__open_sim",
+      "mcp__xcodebuildmcp__boot_sim",
+      "mcp__xcodebuildmcp__build_run_sim_id_ws",
+      "Bash(rm:*)",
+      "Bash(cp:*)",
+      "mcp__xcodebuildmcp__build_sim_id_ws",
+      "mcp__xcodebuildmcp__screenshot",
+      "mcp__xcodebuildmcp__tap"
+    ],
+    "deny": []
+  }
+}
